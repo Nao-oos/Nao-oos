@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I'm Eidy Naomi 👋
 
-<!--
-**Nao-oos/Nao-oos** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Systems Engineering student from Veracruz, Mexico.
 
-Here are some ideas to get you started:
+I build web projects, work with databases and networks, and turn real problems into working software.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tech Stack
+- Languages: Java, Python, C, C#, JavaScript
+- Web: HTML, CSS, JavaScript, Node.js
+- Databases: MySQL, MongoDB, SQL & NoSQL
+- Other: Git, GitHub, Networks
+
+## 🚀 Featured Project
+**SCAR - Spare Parts Catalog and Management System**
+Web app for catalog, sales, inventory, quotations, users and attendance for a local auto parts business.
+Built with HTML, CSS, JavaScript, Node.js and MongoDB.
+👉 github.com/Nao-oos/scar-inventory-management-system
+
+## 🌱 Currently
+- Learning and building new projects
+- Open to internships and junior opportunities
+
+## 📫 Contact
+- GitHub: github.com/Nao-oos
+- Location: Veracruz, Mexico
